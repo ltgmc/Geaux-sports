@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241044">
+<title>Geaux Sports | LSU Athletics</title>
+<style>
+:root{--purple:#241044;--purple2:#35165e;--gold:#f5c542;--ink:#17131d;--muted:#6f6878;--paper:#f7f5fa;--line:#e8e2ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.topbar{background:#16092b;color:#d9cde8;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:9px 5%;display:flex;justify-content:space-between}
+header{background:var(--purple);color:white;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:10}
+.navwrap{max-width:1200px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:950;font-size:27px;letter-spacing:-1.2px;line-height:1}.brand span{color:var(--gold)}
+.brand small{display:block;font-size:9px;letter-spacing:2.2px;color:#d9cde8;margin-top:6px;font-weight:700}
+nav{display:flex;gap:22px;align-items:center;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:#eee8f5}nav a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #806b9b;color:white;padding:8px 11px;border-radius:6px}
+main{max-width:1200px;margin:auto;padding:28px 24px 70px}.eyebrow{font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:#7958a0}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin:16px 0 32px}
+.hero-main{min-height:390px;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,rgba(36,16,68,.18),rgba(20,8,36,.96)),radial-gradient(circle at 75% 25%,#a985d0 0,#51316f 24%,#241044 65%);color:white;padding:34px;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.hero-main:before{content:"LSU";position:absolute;right:-12px;top:16px;font-weight:1000;font-size:clamp(100px,22vw,260px);letter-spacing:-.09em;color:rgba(255,255,255,.07)}
+.tag{display:inline-block;background:var(--gold);color:var(--purple);font-size:10px;font-weight:950;letter-spacing:.12em;padding:7px 10px;border-radius:3px;width:max-content}
+.hero h1{font-size:clamp(34px,5vw,58px);line-height:.98;letter-spacing:-.04em;max-width:650px;margin:17px 0 12px;position:relative}
+.hero p{color:#e4dbea;max-width:550px;line-height:1.6;margin:0 0 20px;position:relative}
+.btn{display:inline-block;background:var(--gold);color:var(--purple);padding:12px 16px;border-radius:5px;font-size:11px;font-weight:950;letter-spacing:.08em;text-transform:uppercase;width:max-content}
+.hero-side{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.sidecard{border-radius:12px;padding:22px;color:white;display:flex;flex-direction:column;justify-content:flex-end;min-height:185px;background:linear-gradient(145deg,#5b3a7c,#241044)}
+.sidecard:nth-child(2){background:linear-gradient(145deg,#80611d,#39245a)}
+.sidecard h2{font-size:22px;line-height:1.08;margin:12px 0 6px}.sidecard p{font-size:13px;color:#e6ddeb;margin:0;line-height:1.5}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;border-bottom:2px solid var(--purple);padding-bottom:10px;margin:34px 0 17px}
+.sectionhead h2{font-size:23px;letter-spacing:-.03em;margin:0}.sectionhead a{font-size:11px;font-weight:900;color:#68438e;text-transform:uppercase;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 4px 16px rgba(30,12,52,.04)}
+.art{height:145px;background:linear-gradient(135deg,#39205a,#8d6ca9);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.17);font-weight:1000;font-size:55px;letter-spacing:-.08em}
+.card:nth-child(2) .art{background:linear-gradient(135deg,#5e431a,#c69a3d)}.card:nth-child(3) .art{background:linear-gradient(135deg,#241044,#6b4b88)}
+.cardbody{padding:17px}.category{font-size:10px;font-weight:950;letter-spacing:.14em;color:#8058a2;text-transform:uppercase}.card h3{font-size:18px;line-height:1.2;margin:9px 0}.card p{font-size:13px;color:var(--muted);line-height:1.55;margin:0 0 12px}.meta{font-size:10px;color:#8b8492;text-transform:uppercase;letter-spacing:.08em}
+.sports{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sport{background:var(--purple);color:white;border-radius:9px;padding:18px;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;border-bottom:3px solid var(--gold);transition:.2s}
+.sport:hover{transform:translateY(-3px);background:var(--purple2)}.sport b{font-size:17px}.sport span{font-size:10px;color:#d6c9e4;letter-spacing:.1em;text-transform:uppercase}
+.lower{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:34px}
+.panel{background:white;border:1px solid var(--line);border-radius:10px;padding:22px}
+.panel h2{margin:0 0 15px;font-size:21px}.featureline{padding:13px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;font-weight:750;font-size:14px}.featureline small{color:#8b8492;font-weight:500;white-space:nowrap}
+.note{font-size:12px;color:var(--muted);line-height:1.6}
+footer{background:#16092b;color:#d7cbe4;padding:30px 24px;text-align:center;border-top:3px solid var(--gold)}footer b{color:var(--gold);font-size:20px}footer p{font-size:11px;line-height:1.6;max-width:650px;margin:10px auto 0}
+@media(max-width:800px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--purple);padding:18px 24px;flex-direction:column;align-items:flex-start;border-bottom:2px solid var(--gold)}nav.open{display:flex}.menu{display:block}.hero{grid-template-columns:1fr}.hero-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.sidecard{min-height:170px}.sports{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}.lower{grid-template-columns:1fr}}
+@media(max-width:520px){.topbar{font-size:9px}.navwrap{padding:15px 18px}.brand{font-size:23px}main{padding:22px 16px 50px}.hero-main{min-height:360px;padding:24px}.hero-side{grid-template-columns:1fr}.sidecard{min-height:140px}.grid{grid-template-columns:1fr}.sports{grid-template-columns:1fr 1fr}.sectionhead h2{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>Independent LSU athletics coverage</span><span>Louisiana • Purple &amp; Gold</span></div>
+<header><div class="navwrap">
+  <a class="brand" href="#">GEAUX <span>SPORTS</span><small>THE TIGERS. THE TRADITION. THE STORIES.</small></a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">MENU</button>
+  <nav>
+    <a href="#latest">Latest</a><a href="#sports">Sports</a><a href="#features">Features</a><a href="#history">History</a><a href="#about">About</a>
+  </nav>
+</div></header>
+<main>
+  <div class="eyebrow">The home of LSU athletics</div>
+  <section class="hero">
+    <article class="hero-main">
+      <span class="tag">WELCOME TO GEAUX SPORTS</span>
+      <h1>ALL TIGERS.<br>ALL THE TIME.</h1>
+      <p>Independent coverage of LSU athletics — from the biggest moments in Tiger Stadium to the teams making history across campus.</p>
+      <a class="btn" href="#sports">Explore LSU sports&nbsp; →</a>
+    </article>
+    <div class="hero-side">
+      <article class="sidecard"><span class="tag">FOOTBALL</span><h2>Every Saturday has a story.</h2><p>Analysis, history, roster coverage and more.</p></article>
+      <article class="sidecard"><span class="tag">BEYOND THE GRIDIRON</span><h2>One university. Every sport.</h2><p>Follow the full range of LSU athletics.</p></article>
+    </div>
+  </section>
+
+  <section id="latest">
+    <div class="sectionhead"><h2>Latest from Geaux Sports</h2><a href="#about">Our coverage →</a></div>
+    <div class="grid">
+      <article class="card"><div class="art">LSU</div><div class="cardbody"><div class="category">Football • Analysis</div><h3>What makes LSU football different?</h3><p>A closer look at the traditions, expectations and identity that define the Tigers.</p><div class="meta">Geaux Sports feature • Sample article</div></div></article>
+      <article class="card"><div class="art">BASEBALL</div><div class="cardbody"><div class="category">Baseball • Around the program</div><h3>A tradition built for the big stage</h3><p>Explore the history and culture surrounding LSU baseball.</p><div class="meta">Geaux Sports feature • Sample article</div></div></article>
+      <article class="card"><div class="art">PURPLE &amp; GOLD</div><div class="cardbody"><div class="category">Opinion • The big picture</div><h3>More than one team, more than one season</h3><p>Why the full LSU athletics story deserves the spotlight.</p><div class="meta">Geaux Sports opinion • Sample article</div></div></article>
+    </div>
+  </section>
+
+  <section id="sports">
+    <div class="sectionhead"><h2>Explore LSU sports</h2><a href="#about">All programs →</a></div>
+    <div class="sports">
+      <a class="sport" href="#latest"><b>Football</b><span>News • Analysis • History</span></a>
+      <a class="sport" href="#latest"><b>Baseball</b><span>News • Scores • Features</span></a>
+      <a class="sport" href="#latest"><b>Men's Basketball</b><span>News • Analysis</span></a>
+      <a class="sport" href="#latest"><b>Women's Basketball</b><span>News • Analysis</span></a>
+      <a class="sport" href="#latest"><b>Gymnastics</b><span>Meet coverage • Features</span></a>
+      <a class="sport" href="#latest"><b>Softball</b><span>News • Scores • Features</span></a>
+      <a class="sport" href="#latest"><b>Track &amp; Field</b><span>Results • Records</span></a>
+      <a class="sport" href="#latest"><b>All other sports</b><span>Explore LSU athletics</span></a>
+    </div>
+  </section>
+
+  <section class="lower">
+    <div class="panel" id="features"><h2>Inside the publication</h2>
+      <div class="featureline"><span>Original reporting &amp; analysis</span><small>NEWSROOM</small></div>
+      <div class="featureline"><span>Player and team profiles</span><small>DATABASE</small></div>
+      <div class="featureline"><span>Records and historic seasons</span><small>ARCHIVE</small></div>
+      <div class="featureline"><span>Columns and fan perspectives</span><small>OPINION</small></div>
+      <p class="note">As the site grows, this area can link to full articles, player pages, statistics and historical records.</p>
+    </div>
+    <div class="panel" id="history"><h2>Built on tradition</h2><p class="note">From championship seasons to unforgettable individual performances, LSU athletics has a deep history worth documenting. Geaux Sports will build a searchable archive of teams, coaches, athletes and defining moments.</p><a class="btn" href="#about">Explore the vision</a></div>
+  </section>
+  <section class="panel" id="about" style="margin-top:18px"><h2>Independent. Informed. All Tigers.</h2><p class="note">Geaux Sports is an independent, fan-focused LSU athletics publication and is not affiliated with or endorsed by Louisiana State University. This is an initial design prototype: sample headlines are illustrative, not current news. News, schedules and statistics should be verified and credited to reliable sources before publication.</p></section>
+</main>
+<footer><b>GEAUX SPORTS</b><p>THE TIGERS. THE TRADITION. THE STORIES.<br>Independent coverage of LSU athletics. Not affiliated with Louisiana State University.</p></footer>
+</body></html>
